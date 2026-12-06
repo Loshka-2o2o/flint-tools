@@ -20,11 +20,11 @@ public final class ModItems {
             DeferredRegister.create(ForgeRegistries.ITEMS, FlintTools.MODID);
 
     public static final RegistryObject<Item> FLINT_SWORD = ITEMS.register("flint_sword",
-            () -> new SwordItem(ModTiers.FLINT, 3, -2.4F, new Item.Properties()));
+            () -> new SwordItem(ModTiers.FLINT, 2, -2.4F, new Item.Properties()));
     public static final RegistryObject<Item> FLINT_PICKAXE = ITEMS.register("flint_pickaxe",
             () -> new PickaxeItem(ModTiers.FLINT, 1, -2.8F, new Item.Properties()));
     public static final RegistryObject<Item> FLINT_AXE = ITEMS.register("flint_axe",
-            () -> new AxeItem(ModTiers.FLINT, 6.0F, -3.1F, new Item.Properties()));
+            () -> new AxeItem(ModTiers.FLINT, 4.0F, -3.1F, new Item.Properties()));
     public static final RegistryObject<Item> FLINT_SHOVEL = ITEMS.register("flint_shovel",
             () -> new ShovelItem(ModTiers.FLINT, 1.5F, -3.0F, new Item.Properties()));
     public static final RegistryObject<Item> FLINT_HOE = ITEMS.register("flint_hoe",
